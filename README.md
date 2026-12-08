@@ -107,7 +107,7 @@ Retail-Sales-Analysis/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/nafisa2475/Retail-Sales-Analysis.git
 ```
 
 ### 2. Open the Project Folder
@@ -119,7 +119,7 @@ cd Retail-Sales-Analysis
 ### 3. Install Required Libraries
 
 ```bash
-pip install pandas matplotlib seaborn streamlit
+pip install -r requirements.txt
 ```
 
 ### 4. Run Data Analysis
